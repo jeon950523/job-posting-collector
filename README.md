@@ -100,7 +100,7 @@ src/
 ### 설치
 
 ```bash
-git clone https://github.com/jeon950523/job-posting-collector.git
+git clone https://github.com/jeon950523/vue-project.git
 cd job-posting-collector
 npm install
 ```
